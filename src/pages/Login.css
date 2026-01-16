@@ -1,0 +1,73 @@
+html, body {
+  background-image: url("https://getwallpapers.com/wallpaper/full/a/5/d/544750.jpg");
+  background-size: cover;
+  background-repeat: no-repeat;
+  height: 100%;
+  font-family: "Numans", sans-serif;
+}
+
+.login-container {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.card {
+  height: 370px;
+  width: 400px;
+  background-color: rgba(0, 0, 0, 0.5) !important;
+}
+
+.card-header h3 {
+  color: white;
+}
+
+.social_icon span:hover {
+  color: white;
+  cursor: pointer;
+}
+
+.input-group-prepend span {
+  width: 50px;
+  background-color: #ffc312;
+  color: black;
+  border: 0;
+}
+
+.form-control:focus {
+  box-shadow: none;
+}
+
+.form-check.remember {
+  margin-left: 25px;
+}
+
+.form-check-label {
+  color: white;
+  cursor: pointer;
+}
+
+.form-check-input {
+  margin-top: 0.35rem;
+}
+
+
+
+.login_btn {
+  color: black;
+  background-color: #ffc312;
+  width: 100px;
+}
+
+.login_btn:hover {
+  background-color: white;
+}
+
+.links {
+  color: white;
+}
+
+.links a {
+  margin-left: 4px;
+}
